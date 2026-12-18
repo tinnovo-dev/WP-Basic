@@ -1,0 +1,42 @@
+/*
+Theme Name: WP Basic
+Theme URI: https://github.com/tinnovo-dev/WP-Basic
+Author: Quim Portero (Tinnovo)
+Description: Tema de WordPress muy básico, con Bootstrap y las fuentes Ubuntu y Ubuntu Mono.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wp-basic
+*/
+
+body {
+  font-family: "Ubuntu", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #212529;
+  background: #fff;
+}
+
+a { color: #77216f; }
+a:hover { color: #5e1a57; }
+
+.site-title { font-weight: 700; }
+
+code, pre, kbd {
+  font-family: "Ubuntu Mono", ui-monospace, monospace;
+}
+
+pre {
+  background: #2c001e;
+  color: #f8f9fa;
+  padding: 1rem;
+  border-radius: .375rem;
+  overflow-x: auto;
+}
+
+.entry-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer.site-footer {
+  border-top: 1px solid #dee2e6;
+}
